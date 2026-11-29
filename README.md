@@ -18,8 +18,8 @@ Test the calculator with different arithmetic operations.
 
 PROGRAM
 OUTPUT
-<img width="1047" height="830" alt="Screenshot 2026-11-29 144731" src="https://github.com/user-attachments/assets/e7c46ba9-8321-49cf-9b75-162423dc16fa" />
 
+<img width="1047" height="830" alt="Screenshot 2026-11-29 144731" src="https://github.com/user-attachments/assets/e7c46ba9-8321-49cf-9b75-162423dc16fa" />
 
 RESULT
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
